@@ -68,9 +68,9 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-blue-50 to-purple-50 py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <section className="bg-linear-to-r from-blue-50 to-purple-50 py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 bg-linear-to-r from-blue-50 to-purple-50">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-linear-to-r from-blue-50 to-purple-50">
             {/* Left Content */}
             <div className="space-y-8">
               <div className="space-y-4">
@@ -102,7 +102,7 @@ export default function Home() {
             <div className="relative">
               <div className="relative z-10">
                 <Image
-                  src="/photo.jpg"
+                  src="/photo1.jpg"
                   alt="Knee pain treatment"
                   width={500}
                   height={600}
